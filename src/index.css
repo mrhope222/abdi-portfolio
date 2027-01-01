@@ -1,4 +1,4 @@
-/* Mobile Responsive Fixes */
+@import "tailwindcss";
 @media (max-width: 768px) {
   /* Stack logo on top, links neatly centered in one row underneath */
   header,
