@@ -491,4 +491,35 @@
     flex-direction: column;
     text-align: center;
   }
+}/* Mobile Fixes */
+@media (max-width: 768px) {
+  /* Stack logo on top, links neatly centered in one row underneath */
+  header,
+  nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 10px;
+  }
+
+  nav ul,
+  nav div:last-child,
+  header ul {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 0;
+    margin: 0;
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+
+  /* Reduce the tall empty gap above the profile circle */
+  section:first-of-type,
+  .hero {
+    padding-top: 28px !important;
+    min-height: auto !important;
+  }
 }
