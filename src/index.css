@@ -1,12 +1,32 @@
-@import "tailwindcss";
+/* Mobile Responsive Fixes */
+@media (max-width: 768px) {
+  /* Stack logo on top, links neatly centered in one row underneath */
+  header,
+  nav {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 10px !important;
+    padding: 12px 10px !important;
+  }
 
-html {
-  scroll-behavior: smooth;
-}
+  nav ul,
+  nav div:last-child,
+  header ul {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    justify-content: center !important;
+    gap: 12px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    font-size: 0.85rem !important;
+    white-space: nowrap !important;
+  }
 
-body {
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
-  background-color: #020617;
-  color: #f8fafc;
-  -webkit-font-smoothing: antialiased;
+  /* Reduce the tall empty gap above the profile circle */
+  section:first-of-type,
+  .hero {
+    padding-top: 28px !important;
+    min-height: auto !important;
+  }
 }
